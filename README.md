@@ -32,13 +32,29 @@
 
 ---
 
-### 🧩 Featured project: PodPress
+### ⭐ Featured: WordPress MCP Server
 
-**The WordPress dev agent that learns your codebase.** It detects any theme and its conventions, generates dev-grade Gutenberg or ACF blocks that match, self-verifies against WordPress standards, and only writes code after a human approves the diff.
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0A0A0A?style=flat&logo=anthropic&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![19 tools](https://img.shields.io/badge/tools-19-5A4FCF?style=flat)
+![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)
 
-🔗 **[github.com/DM-WebSoft-LLP/podpress](https://github.com/DM-WebSoft-LLP/podpress)**
+**Let Claude — or any MCP client — read and manage your WordPress & WooCommerce site in plain English.** 19 tools over the WP REST API (posts, pages, users, media, products, orders), built on the official MCP SDK, with a zero-setup mock mode and a read-only safety guard. Riding the fastest-growing niche in developer tooling right now.
 
-Part of **DMAI** - the AI studio at DM WebSoft, where we build adaptive AI agents for real engineering work.
+🔗 **[github.com/DM-WebSoft-LLP/wordpress-mcp](https://github.com/DM-WebSoft-LLP/wordpress-mcp)**
+
+---
+
+### 🧩 More AI Pods — free & open-source
+
+- **[ERPilot](https://github.com/DM-WebSoft-LLP/erpilot)** — AI copilot for your ERP (ERPNext/Odoo): talk to your data, anomaly alerts, drafted docs.
+- **[RealVoice](https://github.com/DM-WebSoft-LLP/realvoice)** — AI voice agent that calls and qualifies real-estate leads 24/7.
+- **[LeadReply](https://github.com/DM-WebSoft-LLP/leadreply)** — drafts an instant, on-brand reply to every inbound lead.
+- **[ReviewReply](https://github.com/DM-WebSoft-LLP/reviewreply)** — drafts on-brand replies to your Google/Yelp reviews.
+- **[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** — the WordPress dev agent that learns your codebase.
+
+Part of **DMAI** — the AI studio at DM WebSoft.
 
 ---
 
