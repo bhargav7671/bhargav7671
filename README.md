@@ -36,7 +36,7 @@
 
 **The WordPress dev agent that learns your codebase.** It detects any theme and its conventions, generates dev-grade Gutenberg or ACF blocks that match, self-verifies against WordPress standards, and only writes code after a human approves the diff.
 
-🔗 **[github.com/bhargav7671/podpress](https://github.com/bhargav7671/podpress)**
+🔗 **[github.com/DM-WebSoft-LLP/podpress](https://github.com/DM-WebSoft-LLP/podpress)**
 
 Part of **DMAI** - the AI studio at DM WebSoft, where we build adaptive AI agents for real engineering work.
 
