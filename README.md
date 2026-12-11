@@ -53,6 +53,8 @@ A product-and-engineering studio shipping web, app, software and AI since 2019 -
 ### 📫 Let's build something
 
 - 🌐 Web: [dmwebsoft.com](https://www.dmwebsoft.com)
+- ✉️ Email: [bhargav@dmwebsoft.com](mailto:bhargav@dmwebsoft.com)
+- 💬 WhatsApp: [+91 97128 00450](https://wa.me/919712800450)
 - 💼 Open to product partnerships, white-label engineering and AI builds.
 
 <sub>Builder at heart. Entrepreneur by choice. Always shipping.</sub>
