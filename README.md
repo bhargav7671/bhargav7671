@@ -32,7 +32,21 @@
 
 ---
 
-### ⭐ Featured: WordPress MCP Server
+### ⭐ Featured · GroundRAG — RAG you can trust
+
+![Python](https://img.shields.io/badge/Python-3.9--3.12-3776AB?style=flat&logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-grounded-5A4FCF?style=flat)
+![Citations](https://img.shields.io/badge/citations-enforced-success?style=flat)
+![Zero deps](https://img.shields.io/badge/runtime%20deps-0-success?style=flat)
+![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)
+
+**Most "chat with your documents" tools hallucinate. GroundRAG refuses instead.** Every answer is grounded in your documents and cites its sources — and when the answer isn't there, it says so instead of inventing one, with a built-in faithfulness eval to prove the guardrails actually work. Zero-key, zero-dependency Python. RAG is the hottest AI-agent category right now — this is the one you can trust.
+
+🔗 **[github.com/DM-WebSoft-LLP/groundrag](https://github.com/DM-WebSoft-LLP/groundrag)**
+
+---
+
+### ⭐ Also featured · WordPress MCP Server
 
 ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0A0A0A?style=flat&logo=anthropic&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
