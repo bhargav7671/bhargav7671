@@ -32,7 +32,7 @@
 
 ---
 
-### ⭐ Featured · GroundRAG — RAG you can trust
+### ⭐ Featured · GroundRAG - RAG you can trust
 
 ![Python](https://img.shields.io/badge/Python-3.9--3.12-3776AB?style=flat&logo=python&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-grounded-5A4FCF?style=flat)
@@ -40,7 +40,7 @@
 ![Zero deps](https://img.shields.io/badge/runtime%20deps-0-success?style=flat)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)
 
-**Most "chat with your documents" tools hallucinate. GroundRAG refuses instead.** Every answer is grounded in your documents and cites its sources — and when the answer isn't there, it says so instead of inventing one, with a built-in faithfulness eval to prove the guardrails actually work. Zero-key, zero-dependency Python. RAG is the hottest AI-agent category right now — this is the one you can trust.
+**Most "chat with your documents" tools hallucinate. GroundRAG refuses instead.** Every answer is grounded in your documents and cites its sources - and when the answer isn't there, it says so instead of inventing one, with a built-in faithfulness eval to prove the guardrails actually work. Zero-key, zero-dependency Python. RAG is the hottest AI-agent category right now - this is the one you can trust.
 
 🔗 **[github.com/DM-WebSoft-LLP/groundrag](https://github.com/DM-WebSoft-LLP/groundrag)**
 
@@ -54,23 +54,34 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)
 
-**Let Claude — or any MCP client — read and manage your WordPress & WooCommerce site in plain English.** 19 tools over the WP REST API (posts, pages, users, media, products, orders), built on the official MCP SDK, with a zero-setup mock mode and a read-only safety guard. Riding the fastest-growing niche in developer tooling right now.
+**Let Claude - or any MCP client - read and manage your WordPress & WooCommerce site in plain English.** 19 tools over the WP REST API (posts, pages, users, media, products, orders), built on the official MCP SDK, with a zero-setup mock mode and a read-only safety guard. Riding the fastest-growing niche in developer tooling right now.
 
 🔗 **[github.com/DM-WebSoft-LLP/wordpress-mcp](https://github.com/DM-WebSoft-LLP/wordpress-mcp)**
 
 ---
 
-### 🧩 More AI Pods — free & open-source
+### 🧩 More AI Pods - free & open-source
 
-- **[ERPilot](https://github.com/DM-WebSoft-LLP/erpilot)** — AI copilot for your ERP (ERPNext/Odoo): talk to your data, anomaly alerts, drafted docs.
-- **[RealVoice](https://github.com/DM-WebSoft-LLP/realvoice)** — AI voice agent that calls and qualifies real-estate leads 24/7.
-- **[LeadReply](https://github.com/DM-WebSoft-LLP/leadreply)** — drafts an instant, on-brand reply to every inbound lead.
-- **[ReviewReply](https://github.com/DM-WebSoft-LLP/reviewreply)** — drafts on-brand replies to your Google/Yelp reviews.
-- **[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** — the WordPress dev agent that learns your codebase.
+- **[ERPilot](https://github.com/DM-WebSoft-LLP/erpilot)** - AI copilot for your ERP (ERPNext/Odoo): talk to your data, anomaly alerts, drafted docs.
+- **[RealVoice](https://github.com/DM-WebSoft-LLP/realvoice)** - AI voice agent that calls and qualifies real-estate leads 24/7.
+- **[LeadReply](https://github.com/DM-WebSoft-LLP/leadreply)** - drafts an instant, on-brand reply to every inbound lead.
+- **[ReviewReply](https://github.com/DM-WebSoft-LLP/reviewreply)** - drafts on-brand replies to your Google/Yelp reviews.
+- **[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** - the WordPress dev agent that learns your codebase.
 
-Part of **DMAI** — the AI studio at DM WebSoft.
+Part of **DMAI** - the AI studio at DM WebSoft.
 
 ---
+
+### 🛡️ The AI production-safety suite
+
+Six free, open-source AI Pods that make LLM apps safe to ship. Each runs zero-key and ships a built-in eval:
+
+- 📌 **[GroundRAG](https://github.com/DM-WebSoft-LLP/groundrag)**: grounded, cited RAG that refuses when the answer is not in your documents.
+- 🛡️ **[Quarantyne](https://github.com/DM-WebSoft-LLP/quarantyne)**: a prompt-injection firewall for untrusted content.
+- 🧾 **[MCP Shield](https://github.com/DM-WebSoft-LLP/mcp-shield)**: a governance gateway for MCP servers.
+- ⚡ **[lmbrake](https://github.com/DM-WebSoft-LLP/lmbrake)**: a semantic cache that cuts LLM cost and latency.
+- 🔒 **[piiguard](https://github.com/DM-WebSoft-LLP/piiguard)**: detect and redact PII before it reaches an LLM.
+- ❓ **[abstain](https://github.com/DM-WebSoft-LLP/abstain)**: detect hallucinations by self-consistency and abstain when unsure.
 
 ### 🏢 DM WebSoft
 
